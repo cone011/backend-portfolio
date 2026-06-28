@@ -1,6 +1,6 @@
 import { IsNotEmpty, IsString, IsUUID } from 'class-validator';
 
-export class ConsultProductoDto {
+export class ConsultProductDto {
   @IsString()
   @IsNotEmpty()
   @IsUUID()

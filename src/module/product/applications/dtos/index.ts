@@ -1,4 +1,4 @@
 export { UpdateProductoDto } from './updateProduct.dto';
 export { CreateProductDto } from './createProduct.dto';
-export { DeleteProduct } from './deleteProduct.dto';
-export { ConsultProductoDto } from './consultProduct.dto';
+export { DeleteProductDto } from './deleteProduct.dto';
+export { ConsultProductDto } from './consultProduct.dto';

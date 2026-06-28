@@ -1,7 +1,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { Document } from 'mongoose';
 
-export const invoiceModelName = 'Product';
+export const productModelName = 'Product';
 
 @Schema({ timestamps: true })
 export class ProductDocument extends Document {
